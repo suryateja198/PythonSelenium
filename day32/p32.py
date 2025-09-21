@@ -10,4 +10,3 @@ d=webdriver.Edge(service=s)
 d.implicitly_wait(10)
 d.get("https://www.tutorialspoint.com/selenium/practice/frames.php")
 d.maximize_window()
-d.
