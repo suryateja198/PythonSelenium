@@ -11,17 +11,20 @@ class Test_A:
         assert True == True
 
     @pytest.mark.order(3)
-    def test_m3(self, setup):
+    def test_m3(self):
         print("hello this is m3 method")
         assert True == True
 
     @pytest.mark.order(1)
-    def test_m4(self,setup):
+    def test_m4(self):
         print("hello this is m4 method")
         assert True == True
 
-
-
+#
+# These are from different plugins:
+#
+# order → from pytest-order
+# run(order=...) → from pytest-ordering
 
 
 

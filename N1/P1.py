@@ -31,6 +31,7 @@ time.sleep(5)
 
 
 
+
 # T=d.find_element(By.XPATH,"//h2[normalize-space()='Drag and Drop']")
 # d.execute_script("arguments[0].scrollIntoView();",T)
 # time.sleep(2)
